@@ -1,0 +1,55 @@
+# ==============================================================================
+# Global Project Deletions & System Files
+# ==============================================================================
+.DS_Store
+Thumbs.db
+*.pyc
+**/__pycache__/
+
+# Python Virtual Environments
+.venv/
+**/venv/
+**/ENV/
+
+# ==============================================================================
+# Module 1: Twitter Scraper Outputs
+# ==============================================================================
+cookies.json
+lgbtq_christian_longform.csv
+tweets_data.csv
+
+# ==============================================================================
+# Module 2: Reddit Scraper Outputs & Legacy Scripts
+# ==============================================================================
+lin_reg.py
+pmaw.py
+linear_regression_plot.png
+reddit_deep_scrape.csv
+reddit_direct_results.csv
+reddit_targeted_data.csv
+
+# ==============================================================================
+# Module 3: Data Analysis Outputs & Excel Logs
+# ==============================================================================
+encoded_sentiment_results.csv
+FINAL_combined_sentiment_results.csv
+X_Data_PreTrump_Analysis.csv
+X_Data_PreCovid_Analysis.csv
+Model_Overlap_By_Period.xlsx
+Reddit_Data_Covid_Analysis.csv
+Reddit_Data_PreCovid_Analysis.csv
+Reddit_Data_PreTrump_Analysis.csv
+X_Data_Covid_Analysis.csv
+Reddit_Data_PostCovid_Analysis.csv
+
+# Duplicates / Backups
+Copy of FINAL_combined_sentiment_results - FINAL_combined_sentiment_results.csv.csv
+
+# ==============================================================================
+# Module 4: Generated Plots and Visualizations
+# ==============================================================================
+Model_Label_Distributions.png
+Platform_Split_Sentiments.jpg
+Platform_Split_Sentiments_2.jpg
+Sentiment_Proportions_Over_Time.png
+Platform_Split_Sentiments.png
